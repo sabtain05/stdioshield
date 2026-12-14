@@ -1,0 +1,75 @@
+{
+  "name": "stdioshield",
+  "version": "1.0.0",
+  "description": "Zero-dependency runtime stdout firewall for Node.js MCP, LSP, and JSON-RPC stdio servers.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stdio",
+    "stdout",
+    "json-rpc",
+    "lsp",
+    "firewall",
+    "isolator",
+    "sanitizer",
+    "claude-desktop",
+    "cursor",
+    "windsurf",
+    "codex",
+    "zero-dependency"
+  ],
+  "author": "Sabtain Ali <sabtainalipk144@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/sabtain05/stdioshield#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabtain05/stdioshield.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sabtain05/stdioshield/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./auto": {
+      "import": {
+        "types": "./dist/auto.d.ts",
+        "default": "./dist/auto.mjs"
+      },
+      "require": {
+        "types": "./dist/auto.d.cts",
+        "default": "./dist/auto.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "./dist/auto.mjs",
+    "./dist/auto.cjs"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs test/*.test.cjs",
+    "prepublishOnly": "npm run build && npm test"
+  }
+}
