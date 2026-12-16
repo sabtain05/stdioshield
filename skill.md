@@ -1,5 +1,3 @@
-```markdown
----
 name: stdioshield
 description: Diagnose and fix JSON-RPC -32700 stdout pollution crashes in Node.js MCP, LSP, and stdio servers using the zero-dependency stdioshield runtime firewall.
 ---
